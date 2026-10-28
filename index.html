@@ -1,224 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kamlesh Patil | SDET | Senior Software Engineer</title>
-
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <!-- Fonts -->
+  <meta name="theme-color" content="#f2f5f2" />
+  <meta name="description" content="Kamlesh Patil, QA Engineer and SDET specializing in software testing, automation, and quality engineering." />
+  <title>Kamlesh Patil | QA Engineer &amp; SDET</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Icons -->
-  <script src="https://unpkg.com/feather-icons"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
-
-  <!-- Favicons -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#home">Curriculum Vitae</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Kamlesh Patil, home">KP<span>.</span></a>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </div>
-    </div>
-  </nav>
-
-  <!-- HEADER -->
-  <header class="bg-dark text-white text-center py-5" id="home">
-    <div>
-      <img src="avatar-copy.png" class="rounded-circle mb-3" alt="Kamlesh Patil" width="150" />
-      <h1 class="fw-bold">Kamlesh Patil</h1>
-
-      <p class="lead">
-        Senior Software Engineer | SDET | Automation Test Engineer
-      </p>
-
-      <h3>Building Reliable Automation and Quality Engineering Solutions</h3>
-      <p>5 years of experience | Banking &amp; Financial Services | Fleet Management</p>
-
-      <div class="social-icons mt-3">
-        <a href="https://www.linkedin.com/in/iamkamlesh18/" target="_blank" class="text-white me-3"><i data-feather="linkedin"></i></a>
-        <a href="https://github.com/iamkamlesh18" target="_blank" class="text-white me-3"><i data-feather="github"></i></a>
-        <a href="https://www.facebook.com/itzzmekp" target="_blank" class="text-white me-3"><i data-feather="facebook"></i></a>
-        <a href="https://www.instagram.com/thekalpesh9/" target="_blank" class="text-white me-3"><i data-feather="instagram"></i></a>
-      </div>
-
-      <!-- DOWNLOAD BUTTON -->
-      <a href="#" class="btn btn-warning btn-lg mt-4" data-bs-toggle="modal" data-bs-target="#confirmDownloadModal">
-        <i data-feather="arrow-down"></i> Download CV
-      </a>
-    </div>
+      <a class="nav-contact" href="mailto:patilkamlesh1811@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
 
-  <!-- DOWNLOAD MODAL -->
-  <div class="modal fade" id="confirmDownloadModal" tabindex="-1">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title text-dark">Download CV</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+  <main id="main">
+    <section class="hero page-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> QA ENGINEER · SDET · PUNE, INDIA</p>
+        <h1 id="hero-title">Kamlesh<br /><span>Patil</span></h1>
+        <p class="hero-intro">I build confidence in software through thoughtful testing and automation that teams can trust.</p>
+        <div class="hero-facts">
+          <div><strong id="experience-years" aria-label="Experience calculated from September 30, 2021">5.0</strong><span>years at Capgemini</span></div>
+          <div><strong>Retail · BFSI</strong><span>banking, insurance &amp; fleet</span></div>
         </div>
-        <div class="modal-body text-dark">
-          Would you like to download my CV (PDF)?
-        </div>
-        <div class="modal-footer">
-          <button class="btn btn-secondary" data-bs-dismiss="modal">No</button>
-          <a href="./KamleshPatil_CV.pdf"
-             class="btn btn-primary"
-             download="KamleshPatil_CV.pdf">
-            Yes
-          </a>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">Explore experience <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:patilkamlesh1811@gmail.com">patilkamlesh1811@gmail.com <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <div class="hero-portrait">
+        <img src="avatar-copy.png" alt="Kamlesh Patil outdoors in Pune" />
+        <div class="portrait-caption"><span>GOOD SOFTWARE</span><span>IS TESTED WITH INTENT.</span></div>
+        <span class="portrait-index" aria-hidden="true">01 / PROFILE</span>
+      </div>
+      <a class="scroll-cue" href="#profile"><span aria-hidden="true">↓</span> Scroll to know me</a>
+    </section>
+
+    <section class="profile-section section-band" id="profile" aria-labelledby="profile-title">
+      <div class="page-width profile-layout">
+        <div class="section-heading">
+          <p class="eyebrow">01 — PROFILE</p>
+          <h2 id="profile-title">Quality is a<br /><em>team sport.</em></h2>
+        </div>
+        <div class="profile-content">
+          <p class="profile-lead">Senior Software Engineer, SDET, and Automation Test Engineer at Capgemini, working across software testing and automation since September 2021.</p>
+          <p class="profile-body">I enjoy turning complex requirements into clear test coverage, reliable automation, and useful feedback for delivery teams. My experience spans retail banking, capital markets, investment banking, insurance, BFSI, and fleet management.</p>
+          <div class="facts-grid">
+            <div class="fact"><span>Based in</span><strong>Pune, India</strong></div>
+            <div class="fact"><span>Experience</span><strong>Sep 2021 – Present</strong></div>
+            <div class="fact"><span>Education</span><strong>B.E. Mechanical Engineering, 2019</strong></div>
+            <div class="fact"><span>Languages</span><strong>English · Hindi · Marathi</strong></div>
+            <div class="fact"><span>Ways of working</span><strong>Analysis · teamwork · clear communication</strong></div>
+            <div class="fact"><span>Outside the sprint</span><strong>Teaching QA · learning · open source · psychology</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section page-width" id="experience" aria-labelledby="experience-title">
+      <div class="section-topline">
+        <div><p class="eyebrow">02 — WORK EXPERIENCE</p><h2 id="experience-title">Project highlights</h2></div>
+        <p class="section-aside">Senior Software Engineer<br />Capgemini · September 2021 – Present</p>
+      </div>
+
+      <article class="project project-featured">
+        <div class="project-meta"><span>RETAIL BANKING · CAPITAL MARKETS · BFSI</span><span>01</span></div>
+        <div class="project-main">
+          <div class="project-title"><h3>Union Bank</h3><p>Empower · Digital Channels · Commercial Card · Unified Case Management</p></div>
+          <div class="project-detail">
+            <div class="project-columns">
+              <div><h4>Contributions</h4><ul><li>Created test cases, scenarios, and traceability from BRDs and mapping documents.</li><li>Automated loan, card, and digital banking workflows.</li><li>Validated APIs and database consistency.</li><li>Supported UAT sign-off across Agile sprints.</li></ul></div>
+              <div><h4>Testing focus</h4><ul><li>Manual, functional, regression, and UAT</li><li>Loan, card, and digital banking workflows</li><li>API and database validation</li><li>Requirements traceability</li></ul></div>
+            </div>
+            <p class="tool-line"><strong>Tools</strong> Java · Selenium WebDriver · Cucumber BDD · REST Assured · SQL · Jira</p>
+            <p class="result-line"><span>RESULT</span> Supported complete requirement coverage across multiple Agile sprints and UAT sign-offs.</p>
+            <a class="project-link" href="https://iamkamlesh18.github.io/my-portfolio/#/guides/project-stories/union-bank-risk-and-trust" target="_blank" rel="noreferrer">View project details <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta"><span>FLEET MANAGEMENT</span><span>02</span></div>
+        <div class="project-main">
+          <div class="project-title"><h3>Elements</h3><p>Tracking · Maintenance · Asset management</p></div>
+          <div class="project-detail">
+            <p class="project-summary">Testing vehicle, maintenance, tracking, and asset workflows with configurable automation.</p>
+            <div class="project-columns">
+              <div><h4>Contributions</h4><ul><li>Built configurable test flows with the Rainbow framework.</li><li>Validated tracking, maintenance, and asset workflows.</li><li>Created data-driven regression packs.</li></ul></div>
+              <div><h4>Testing focus</h4><ul><li>End-to-end, functional, and regression testing</li><li>Data-driven testing and API validation</li></ul></div>
+            </div>
+            <p class="tool-line"><strong>Tools</strong> Rainbow framework · YAML · Java · REST Assured · Postman</p>
+            <p class="result-line"><span>RESULT</span> Reduced manual effort by 60% through data-driven regression packs; recognized for framework ownership and defect-free UAT delivery.</p>
+            <a class="project-link" href="https://iamkamlesh18.github.io/my-portfolio/#/guides/project-stories/elements-fleet-management" target="_blank" rel="noreferrer">View project details <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta"><span>RETAIL BANKING · BFSI</span><span>03</span></div>
+        <div class="project-main">
+          <div class="project-title"><h3>COOP — Retail COOP<br />&amp; Smile Portal</h3><p>Retail COOP · Smile Portal</p></div>
+          <div class="project-detail">
+            <p class="project-summary">Built and maintained UI and API automation for the COOP retail banking and Smile Portal account.</p>
+            <div class="project-columns">
+              <div><h4>Contributions</h4><ul><li>Designed and maintained an end-to-end automation framework.</li><li>Created UI and API test suites in CI/CD.</li><li>Built reusable test components.</li><li>Partnered on defect triage and SQL validation.</li></ul></div>
+              <div><h4>Testing focus</h4><ul><li>End-to-end UI automation and API testing</li><li>Functional, regression, and sanity testing</li><li>Backend data validation</li></ul></div>
+            </div>
+            <p class="tool-line"><strong>Tools</strong> Java · Serenity BDD · Selenium · REST Assured · SQL · GitLab CI/CD</p>
+            <p class="result-line"><span>RESULT</span> Improved test-cycle efficiency by 40% through reusable test components.</p>
+            <a class="project-link" href="https://iamkamlesh18.github.io/my-portfolio/#/guides/project-stories/cooperative-bank-automation" target="_blank" rel="noreferrer">View project details <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta"><span>INSURANCE · FINANCIAL SERVICES</span><span>04</span></div>
+        <div class="project-main">
+          <div class="project-title"><h3>RSA Intact<br />Insurance</h3><p>Requirements-led quality</p></div>
+          <div class="project-detail">
+            <p class="project-summary">Testing insurance features by clarifying requirements, designing test cases, and combining manual checks with automation.</p>
+            <div class="project-columns">
+              <div><h4>Contributions</h4><ul><li>Clarified requirements with the team before and during implementation.</li><li>Designed scenarios and cases from requirements and acceptance criteria.</li><li>Performed functional and regression testing; documented defects and results.</li><li>Created and maintained automation for repeatable checks.</li><li>Collaborated with developers and business teammates through testing and release.</li></ul></div>
+              <div><h4>Testing focus</h4><ul><li>Requirements review and test design</li><li>Functional and regression testing</li><li>Automation, defect reporting, and retesting</li><li>Agile Scrum collaboration</li></ul></div>
+            </div>
+            <p class="result-line"><span>RESULT</span> Supported requirement-based testing, repeatable automation, and clear feedback throughout the development cycle.</p>
+            <a class="project-link" href="https://iamkamlesh18.github.io/my-portfolio/#/guides/project-stories/rsa-intact-insurance" target="_blank" rel="noreferrer">View project details <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="skills-section section-band" id="skills" aria-labelledby="skills-title">
+      <div class="page-width">
+        <div class="section-topline"><div><p class="eyebrow">03 — SKILLS &amp; TOOLS</p><h2 id="skills-title">What I work with</h2></div><p class="section-aside">A practical toolkit for coverage<br />from requirements to release.</p></div>
+        <div class="skills-grid">
+          <article class="skill-group"><span class="skill-number">01</span><h3>Testing</h3><p>Manual and functional testing · test case design and execution · regression · smoke · sanity · UAT · integration · end-to-end · exploratory · risk-based · mobile · cross-browser · mainframe integration · boundary value analysis · equivalence partitioning · decision tables · defect life cycle · reporting and triage · requirements traceability · test data</p></article>
+          <article class="skill-group"><span class="skill-number">02</span><h3>Automation &amp; programming</h3><p>Java · Python · C# · JavaScript · Selenium WebDriver · Playwright · Cypress · Page Object Model · Serenity BDD · Cucumber · Gherkin · TestNG · JUnit · Maven · YAML · data-driven testing · reusable test components</p></article>
+          <article class="skill-group"><span class="skill-number">03</span><h3>API &amp; databases</h3><p>API testing · REST Assured · Postman · Swagger · JSON and XML validation · HTTP methods and status codes · request and response checks · SQL · backend data validation</p></article>
+          <article class="skill-group"><span class="skill-number">04</span><h3>Delivery &amp; tools</h3><p>Agile / Scrum · BDD · TDD · Git · GitHub · GitLab CI/CD · GitHub Actions · Jenkins · Jira · ALM · Xray · Zephyr · Confluence · IntelliJ IDEA · Eclipse · VS Code · BrowserStack · Windows · Linux</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning-section page-width" id="learning" aria-labelledby="learning-title">
+      <div class="learning-heading"><p class="eyebrow">04 — CERTIFICATIONS &amp; LEARNING</p><h2 id="learning-title">Training and<br /><em>education.</em></h2></div>
+      <div class="learning-content">
+        <div class="learning-list"><h3>Certifications &amp; training</h3><ul><li>Azure Fundamentals (AZ-900)</li><li>Azure AI Fundamentals (AI-900)</li><li>Azure Developer Associate (AZ-204)</li><li>Salesforce Certified Agentforce Specialist</li><li>Agile Software Development — Coursera</li><li>Retail Banking — Capgemini University</li><li>Investment Banking — Capgemini University</li><li>Ocean Certified — Automation Testing, Capgemini (L1 and L2)</li><li>Ocean Certified — Gen AI Tools Testing, Capgemini</li><li>Retail Banking (L1 and L2) · Insurance (L1 and L2)</li></ul></div>
+        <div class="learning-list education-list"><h3>Education</h3><div class="education-item"><span>2019</span><p><strong>B.E. in Mechanical Engineering</strong><br />R. C. Patel Institute of Technology</p></div><div class="education-item"><span>2016</span><p><strong>Diploma</strong><br />Smt. S. Patil Institute of Technology</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="page-width contact-layout">
+        <div><p class="eyebrow">05 — CONTACT &amp; PROFILES</p><h2 id="contact-title">Let’s make<br /><em>quality matter.</em></h2><p class="availability">Open to remote, hybrid, or on-site roles and relocation across India.<br />Notice period: 90 days.</p></div>
+        <div class="contact-links">
+          <a class="contact-email" href="mailto:patilkamlesh1811@gmail.com">patilkamlesh1811@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="tel:+917770000347"><span>PHONE</span>+91 77700 00347 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/iamkamlesh18/" target="_blank" rel="noreferrer"><span>LINKEDIN</span>linkedin.com/in/iamkamlesh18 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/iamkamlesh18" target="_blank" rel="noreferrer"><span>GITHUB</span>github.com/iamkamlesh18 <span aria-hidden="true">↗</span></a>
+          <a href="https://iamkamlesh18.github.io/iamkamlesh18/" target="_blank" rel="noreferrer"><span>DEVELOPER PROFILE</span>iamkamlesh18.github.io/iamkamlesh18 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-top">
+      <div class="footer-signoff"><a class="wordmark" href="#top">KP<span>.</span></a><p>Better testing. More confident releases.</p></div>
+      <div class="side-projects"><p class="eyebrow">SIDE PROJECTS</p><div><a href="TableGenerator.html">Table Generator <span>Small JavaScript tool for generating multiplication tables.</span></a><a href="littlelemon.html">Little Lemon <span>A responsive restaurant website and frontend practice project.</span></a></div></div>
     </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about" class="py-5 bg-light">
-    <div class="container">
-      <h2 class="text-center fw-bold mb-4">Professional Summary</h2>
-      <p>
-        SDET and Senior Software Engineer with <strong>5 years of experience</strong> in
-        software testing, quality assurance, automation, and manual testing in the Banking
-        and Financial Services sector.
-        <br /><br />
-        Experienced in designing resilient, data-driven UI and API automation using
-        <strong>Java, Selenium WebDriver, Serenity BDD, Cucumber, TestNG, JUnit,
-        REST Assured, and Postman</strong>.
-        <br /><br />
-        Skilled in reusable BDD frameworks, Page Object Model, dynamic XPath, functional and
-        regression testing, integration and end-to-end testing, defect management, and
-        risk-based testing.
-        <br /><br />
-        Hands-on with Agile/Scrum, SDLC/STLC, SQL-based data validation, Jenkins, Git, and
-        CI/CD. Domain experience includes <strong>Fleet Management, Retail Banking, and
-        Union Bank</strong>.
-      </p>
-    </div>
-  </section>
-
-  <!-- RESUME -->
-  <section id="resume" class="py-5">
-    <div class="container">
-      <h2 class="text-center fw-bold mb-4"><i class="fas fa-file-alt"></i> Resume</h2>
-
-      <!-- EXPERIENCE -->
-      <div class="mb-5">
-        <h3><i class="fas fa-briefcase"></i> Experience</h3>
-
-        <h4>Senior Software Engineer – Capgemini</h4>
-        <p><em>Sept 2021 – Present</em></p>
-
-        <ul class="list-unstyled">
-          <li>• Designed, developed, and maintained resilient Java and Serenity BDD automation frameworks.</li>
-          <li>• Improved UI and API test coverage and execution efficiency across projects.</li>
-          <li>• Created automated UI and API scenarios using Cucumber, TestNG, and REST Assured.</li>
-          <li>• Performed functional, regression, smoke, and sanity testing, with backend validation using SQL.</li>
-          <li>• Integrated automation suites with GitLab CI/CD and Jenkins pipelines.</li>
-          <li>• Built data-driven automation supporting Agile sprints and user acceptance testing.</li>
-          <li>• Delivered end-to-end automation across Fleet Management, Retail Banking, and Union Bank domains.</li>
-        </ul>
-      </div>
-
-      <!-- SKILLS -->
-      <div class="mb-5">
-        <h3><i class="fas fa-code"></i> Skills</h3>
-        <ul class="list-unstyled">
-          <li><strong>Languages:</strong> Java, JavaScript</li>
-          <li><strong>UI Automation:</strong> Selenium WebDriver, Serenity BDD, Cucumber, TestNG, JUnit, Cypress, Playwright</li>
-          <li><strong>API Testing:</strong> REST Assured, Postman</li>
-          <li><strong>Framework Design:</strong> Page Object Model (POM), data-driven testing, BDD</li>
-          <li><strong>Testing:</strong> Manual, functional, regression, smoke, sanity, mobile, and automation testing</li>
-          <li><strong>Tools & CI/CD:</strong> Jenkins, Git, GitHub, GitLab CI/CD, Maven, JIRA, GitHub Copilot</li>
-          <li><strong>Quality Practices:</strong> Defect life cycle, Agile/Scrum, SDLC/STLC, risk-based testing, SQL data validation</li>
-          <li><strong>AI Tools:</strong> Generative AI tools</li>
-        </ul>
-      </div>
-
-      <!-- CERTIFICATIONS -->
-      <div class="mb-5">
-        <h3><i class="fas fa-certificate"></i> Certifications</h3>
-        <p>Salesforce Certified Agentforce Specialist</p>
-        <p>Microsoft Certified: Azure Fundamentals (AZ-900)</p>
-        <p>Microsoft Certified: Azure AI Fundamentals (AI-900)</p>
-        <p>Microsoft Certified: Azure Developer Associate (AZ-204, valid through November 2026)</p>
-        <p>Agile Software Development – Coursera</p>
-      </div>
-
-      <!-- EDUCATION -->
-      <div class="mb-5">
-        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-        <p><strong>Bachelor of Engineering (Mechanical Engineering)</strong> – R.C. Patel Institute of Technology, Shirpur, 2019</p>
-      </div>
-
-      <!-- PROJECTS (UNCHANGED) -->
-      <div id="projects" class="mb-5">
-        <h3><i class="fas fa-project-diagram"></i> Projects</h3>
-
-        <p>
-          <strong><a class="project-link" href="TableGenerator.html" target="_blank">Table Generator</a></strong> –
-          A simple dynamic HTML table generator project built using JavaScript.
-        </p>
-
-        <p>
-          <strong><a class="project-link" href="littlelemon.html" target="_blank">Little Lemon Restaurant</a></strong> –
-          Restaurant website project showcasing frontend UI and responsive design.
-        </p>
-
-        <p>
-          <strong><a class="project-link" href="https://iamkamlesh18.github.io/my-portfolio" target="_blank">Portfolio Website</a></strong> –
-          Portfolio website built using React.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="py-5 bg-light">
-    <div class="container">
-      <h2 class="text-center fw-bold mb-4">Contact Details</h2>
-      <p>Email: <a href="mailto:patilkamlesh1811@gmail.com">patilkamlesh1811@gmail.com</a></p>
-      <p>Phone: +91-7770000347</p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/iamkamlesh18/" target="_blank">linkedin.com/in/iamkamlesh18</a></p>
-      <p>GitHub: <a href="https://github.com/iamkamlesh18" target="_blank">github.com/iamkamlesh18</a></p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="text-center py-3 bg-dark text-white">
-    <p>© 2026 - Kamlesh Patil</p>
-    <p>SDET | Senior Software Engineer | Quality Engineering</p>
+    <div class="page-width footer-bottom"><span>© <span id="current-year">2026</span> Kamlesh Patil</span><a href="https://iamkamlesh18.github.io/my-portfolio/#/site-notes">A small note for keeping my work consistent across sites. <strong>Site reference ↗</strong></a></div>
   </footer>
 
-  <!-- JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script>feather.replace();</script>
+  <script>
+    const startDate = new Date(2021, 8, 30);
+    const today = new Date();
+    let completedMonths = (today.getFullYear() - startDate.getFullYear()) * 12 + today.getMonth() - startDate.getMonth();
 
+    if (today.getDate() < startDate.getDate()) completedMonths -= 1;
+
+    const years = Math.floor(completedMonths / 12);
+    const months = completedMonths % 12;
+    const experience = document.getElementById("experience-years");
+    experience.textContent = `${years}.${months}`;
+    experience.setAttribute("aria-label", `${years} years and ${months} months of experience`);
+    document.getElementById("current-year").textContent = today.getFullYear();
+  </script>
 </body>
 </html>
