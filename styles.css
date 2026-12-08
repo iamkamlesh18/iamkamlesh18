@@ -175,8 +175,14 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: 0; }
 .footer-bottom a:hover, .side-projects a:hover { color: var(--lime); }
 .side-projects > div a { min-height: 86px; padding: 14px 16px; border: 1px solid rgb(255 255 255 / 12%); transition: border-color 180ms ease, transform 180ms ease, background 180ms ease; }
 .side-projects > div a:hover { transform: translateY(-3px); border-color: var(--lime); background: rgb(255 255 255 / 4%); }
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity 650ms ease, transform 650ms ease; }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.reveal { opacity: 1; transform: translateY(0); }
+.reveal-ready .reveal { opacity: 0; transform: translateY(18px); transition: opacity 650ms ease, transform 650ms ease; }
+.reveal-ready .reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal-ready .reveal { opacity: 1; transform: none; transition: none; }
+  .button, .hero-copy, .hero-portrait, .fact, .project, .skill-group, .side-projects > div a { transition: none; }
+}
 @keyframes rise-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 800px) {
   .page-width { width: calc(100% - 56px); }
