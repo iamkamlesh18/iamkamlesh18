@@ -6,7 +6,7 @@ Welcome to my profile!
 
 ## I'm a Senior Software Engineer | SDET | Automation Test Engineer
 
-**Java | Selenium | Serenity BDD | Cucumber | TestNG | API Testing | REST Assured | SQL | CI/CD | Agile**
+**Java | JavaScript | Selenium | Serenity BDD | Cucumber | Playwright (learning) | Cypress (learning) | API Testing | REST Assured | SQL | CI/CD | Agile**
 
 - 🔭 Currently working as a **Senior Software Engineer / Automation Test Engineer at Capgemini**
 - 🧪 Specialized in **UI Automation, BDD, API Testing, Regression Testing & Quality Engineering**
@@ -126,6 +126,7 @@ This improved locator reusability and reduced framework maintenance effort.
 
 ### Programming
 - Java
+- JavaScript
 - OOP
 - Collections
 - Exception Handling
@@ -248,21 +249,22 @@ Smt. S. Patil Institute of Technology, Chopda — 2016
 # 🛠️ Tech Stack
 
 ```text
-Java
+Programming
+ ├── Java
+ └── JavaScript
+
+Automation
  ├── Selenium
  ├── Serenity BDD
  ├── Cucumber
  ├── TestNG
- └── JUnit
+ ├── JUnit
+ ├── Playwright
+ └── Cypress (currently learning)
 
 API
  ├── REST Assured
  └── Postman
-
-Additional automation
- ├── Cypress
- ├── Playwright
- └── Page Object Model
 
 Tools
  ├── Maven
