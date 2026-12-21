@@ -295,6 +295,7 @@ https://iamkamlesh18.github.io/iamkamlesh18/
 
 Quality engineering is my profession, and creating thoughtful digital experiences is another part of who I am. I bring ideas I care about to life as interactive websites, using HTML and CSS and, for some experiences, React and Vite.
 
+- [Rhythm of Life — Find Your Natural Rhythm](https://iamkamlesh18.github.io/rhythm-of-life/) — A guided space for emotional wellbeing, energy work, affirmations, and discovering your natural rhythm.
 - [Sōma — Find Your Stillness](https://iamkamlesh18.github.io/soma/) — A space for guided breathing, Surya Namaskar, meditation, contemplative sound, and music.
 - [Manifest — Words, Vision, Vibration](https://iamkamlesh18.github.io/manifestation/) — An affirmation experience built around intention, visualization, sound, and gratitude.
 - [Come Home — A Practice of Presence](https://iamkamlesh18.github.io/self/) — A gentle place to breathe, meditate, reflect, and explore contemplative traditions.
