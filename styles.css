@@ -188,7 +188,9 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: 0; }
 .creation-art-rhythm::before { width: 194px; height: 126px; border-color: rgb(239 214 183 / 46%); transform: translate(-50%, -50%) rotate(28deg); }
 .creation-art-rhythm::after { width: 130px; height: 130px; border-color: rgb(226 169 147 / 55%); }
 .creation-art-rhythm .creation-art-orbit { width: 220px; height: 74px; border-color: rgb(226 169 147 / 75%); animation-duration: 30s; }
-.creation-art-rhythm .creation-art-word { color: #fff0d9; font-size: 30px; letter-spacing: 4px; }
+.creation-art-identity { position: absolute; z-index: 1; top: 50%; left: 50%; display: grid; justify-items: center; gap: 5px; color: #fff0d9; transform: translate(-50%, -50%); }
+.creation-art-identity svg { width: 36px; height: 36px; animation: creation-pulse 3s ease-in-out infinite alternate; }
+.creation-art-identity span { font: 600 13px/1 var(--display); letter-spacing: 3px; }
 .creation-art-manifest { background: radial-gradient(circle at 50% 50%, #dfa882 0, #b66f61 42%, #754b58 100%); color: #fff2df; }
 .creation-art-manifest::before { width: 188px; height: 128px; transform: translate(-50%, -50%) rotate(-24deg); }
 .creation-art-manifest .creation-art-orbit { border-color: rgb(255 238 202 / 76%); animation-direction: reverse; }
@@ -205,6 +207,7 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: 0; }
 .creation-visit > span { color: var(--coral); transition: transform 180ms ease; }
 .creation-card:hover .creation-visit > span { transform: translate(3px, -3px); }
 @keyframes creation-orbit { to { rotate: 360deg; } }
+@keyframes creation-pulse { to { transform: scale(1.12); } }
 .site-footer { padding: 42px 0 20px; background: #14231f; color: var(--white); }
 .footer-top { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 70px; padding-bottom: 35px; }
 .footer-signoff p { margin: 12px 0 0; color: #a8b8b0; font-size: 13px; }
@@ -239,7 +242,7 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: 0; }
   .project-main { grid-template-columns: minmax(220px, 0.72fr) minmax(0, 1.28fr); gap: 28px; }
   .contact-layout { gap: 42px; }
 }
-@media (max-width: 1050px) {
+@media (max-width: 900px) {
   .creation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
