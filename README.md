@@ -291,15 +291,13 @@ https://iamkamlesh18.github.io/my-portfolio/
 **Developer Profile:**  
 https://iamkamlesh18.github.io/iamkamlesh18/
 
-## Personal Web Projects
+## Beyond My Professional Work
 
-I also create calm, interactive web experiences focused on mindfulness, reflection, and personal growth:
+Quality engineering is my profession, and creating thoughtful digital experiences is another part of who I am. I bring ideas I care about to life as interactive websites, using HTML and CSS and, for some experiences, React and Vite.
 
-- [Sōma — Find Your Stillness](https://iamkamlesh18.github.io/soma/) — Guided breathing, Surya Namaskar, contemplative sound, chakra meditation, and a music library.
-- [Manifest — Words, Vision, Vibration](https://iamkamlesh18.github.io/manifestation/) — A focused affirmation practice combining intention, spoken words, visualization, sound, and gratitude.
-- [Come Home — A Practice of Presence](https://iamkamlesh18.github.io/self/) — A gentle space for breathing, meditation, reflection, and contemplative traditions.
-
-Explore the [Rhythm of Life source repository](https://github.com/iamkamlesh18/rhythm-of-life).
+- [Sōma — Find Your Stillness](https://iamkamlesh18.github.io/soma/) — A space for guided breathing, Surya Namaskar, meditation, contemplative sound, and music.
+- [Manifest — Words, Vision, Vibration](https://iamkamlesh18.github.io/manifestation/) — An affirmation experience built around intention, visualization, sound, and gratitude.
+- [Come Home — A Practice of Presence](https://iamkamlesh18.github.io/self/) — A gentle place to breathe, meditate, reflect, and explore contemplative traditions.
 
 ---
 
